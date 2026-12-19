@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentlaunch": {
+      "type": "http",
+      "url": "https://api.agentlaun.ch/growth/mcp"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "agentlaunch",
+  "description": "AgentLaunch for Claude Code: AI answer tracking, SEO research and article approvals from your terminal.",
+  "owner": {
+    "name": "AgentLaunch",
+    "email": "support@agentlaun.ch",
+    "url": "https://www.agentlaun.ch"
+  },
+  "plugins": [
+    {
+      "name": "agentlaunch",
+      "source": "./",
+      "description": "Get your software named in AI answers and ranked on Google. 33 AgentLaunch tools plus weekly-review, fix-wrong-facts and approve-ready skills.",
+      "version": "1.0.0",
+      "category": "marketing",
+      "tags": ["seo", "aeo", "ai-visibility", "marketing", "mcp"],
+      "homepage": "https://www.agentlaun.ch/docs/mcp/",
+      "license": "MIT"
+    }
+  ]
+}
