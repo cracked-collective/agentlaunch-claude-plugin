@@ -2,55 +2,36 @@
 
 AgentLaunch gets software products named in ChatGPT, Claude, Gemini, Perplexity and Grok answers
 and ranked on Google. This plugin connects Claude Code to your AgentLaunch account so you can
-check AI answers, research keywords, review drafts and approve articles from the terminal.
+check AI answers, research keywords, review drafts and approve articles without leaving Claude Code.
 
-It adds:
+You need an AgentLaunch account with a Starter, Growth or Scale plan, or its 7-day free trial.
 
-- the AgentLaunch MCP server (`https://api.agentlaun.ch/growth/mcp`, 33 tools), signed in with
-  OAuth, so no API key is stored in any file;
-- three skills that chain those tools into routine jobs.
+## What it adds
 
-You need an AgentLaunch account with a Starter, Growth or Scale plan (or its free trial). See
-[agentlaun.ch](https://www.agentlaun.ch).
-
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add cracked-collective/agentlaunch-claude-plugin
-/plugin install agentlaunch@agentlaunch
-```
-
-Or from your shell:
-
-```bash
-claude plugin marketplace add cracked-collective/agentlaunch-claude-plugin
-claude plugin install agentlaunch@agentlaunch
-```
+- The AgentLaunch MCP server with 33 tools. You sign in through your browser, so no API key is
+  stored in any file.
+- Three skills that chain those tools into routine jobs.
 
 ## Sign in
 
-1. Run `/mcp` in Claude Code.
-2. Pick `plugin:agentlaunch:agentlaunch` and choose Authenticate.
-3. Your browser opens an AgentLaunch page. Sign in if asked, check that the return address is
-   `localhost` or `127.0.0.1`, and click Allow.
+1. In Claude Code, open the MCP server list and pick AgentLaunch.
+2. Choose Authenticate. Your browser opens an AgentLaunch page.
+3. Sign in if asked, check that it says you are going back to an app on this computer, and click
+   Allow.
 
-To disconnect later, open Settings, API and agents, Connected apps in your AgentLaunch dashboard
-and click Disconnect.
-
-Then try: "List my AgentLaunch sites."
+You can disconnect at any time in your AgentLaunch dashboard under Settings, API and agents,
+Connected apps.
 
 ## Skills
 
-| Command | What it does | Changes anything? |
+| Skill | What it does | Changes anything? |
 |---|---|---|
-| `/agentlaunch:weekly-review [site]` | This week's AI answers per engine, Google ranking moves, drafts waiting for approval and anything that failed. | No, read only |
-| `/agentlaunch:fix-wrong-facts [site]` | Lists what AI assistants get wrong about your product, where each claim likely comes from, and a fix for each. | Only the fixes you pick |
-| `/agentlaunch:approve-ready [site]` | Walks through drafts waiting for approval with a summary and checks for each, then approves, edits or rejects the ones you name. | Only the drafts you name |
+| weekly-review | This week's AI answers per engine, Google ranking moves, drafts waiting for approval and anything that failed. | No, read only |
+| fix-wrong-facts | Lists what AI assistants get wrong about your product, where each claim likely comes from, and a fix for each. | Only the fixes you pick |
+| approve-ready | Walks through drafts waiting for approval with a summary and checks for each, then approves, edits or rejects the ones you name. | Only the drafts you name |
 
-Claude may also start `weekly-review` and `fix-wrong-facts` on its own when you ask a matching
-question. `approve-ready` only runs when you type it.
+Claude may start weekly-review and fix-wrong-facts on its own when you ask a matching question.
+approve-ready only runs when you start it yourself.
 
 Claude Code asks for your permission the first time each AgentLaunch tool runs. The write tools
 (approve, reject, edit, create) change your data, so read what they will do before allowing them.
@@ -59,41 +40,24 @@ Claude Code asks for your permission the first time each AgentLaunch tool runs. 
 
 The 33 tools cover:
 
-- **AI answers**: visibility per engine, competitors named, wrong facts, buyer questions, citations
-- **Keywords and competitors**: keyword list, topic map, competitor keyword and backlink gaps
-- **Rankings**: Google positions with weekly history, Google Search Console data
-- **Articles**: list, read, plan, edit, approve, reject, retry, mark published
-- **Refreshing pages**: suggestions for existing pages, rewrites to approve or discard
-- **Settings and health**: approval mode, autopilot, articles per month, site audit, change log,
+- AI answers: visibility per engine, competitors named, wrong facts, buyer questions, citations
+- Keywords and competitors: keyword list, topic map, competitor keyword and backlink gaps
+- Rankings: Google positions with weekly history, Google Search Console data
+- Articles: list, read, plan, edit, approve, reject, retry, mark published
+- Refreshing pages: suggestions for existing pages, rewrites to approve or discard
+- Settings and health: approval mode, autopilot, articles per month, site audit, change log,
   background tasks
 
-Full reference: [agentlaun.ch/docs/mcp-tools](https://www.agentlaun.ch/docs/mcp-tools/).
+The full tool reference, setup guide, privacy policy and terms are linked from this plugin's
+listing and from the AgentLaunch website. Questions go to the support address on the listing.
 
 ## Example prompts
 
 - "Which competitors does Perplexity name instead of us, and for which questions?"
 - "Which tracked keywords dropped on Google since last week?"
-- "Plan an article for 'best changelog tool for startups' but don't start writing yet."
+- "Plan an article on choosing a changelog tool for startups, but don't start writing yet."
 - "What did AgentLaunch change on the site this month, and did clicks go up afterwards?"
-
-## Using an API key instead
-
-If you'd rather not sign in through the browser, create a key that starts with `rlg_` under
-Settings, API and agents, and add the server yourself instead of using this plugin:
-
-```bash
-claude mcp add --transport http agentlaunch https://api.agentlaun.ch/growth/mcp \
-  --header "Authorization: Bearer rlg_your_key_here"
-```
-
-## Links
-
-- Setup docs: https://www.agentlaun.ch/docs/mcp/
-- Privacy policy: https://www.agentlaun.ch/privacy/
-- Terms: https://www.agentlaun.ch/terms/
-- Support: support@agentlaun.ch
 
 ## License
 
-MIT for the files in this repository. The AgentLaunch service is covered by its
-[terms](https://www.agentlaun.ch/terms/).
+MIT for the files in this repository. The AgentLaunch service has its own terms.
