@@ -3,14 +3,6 @@ name: weekly-review
 description: This week's AI answers, Google rankings and articles waiting for approval, for one AgentLaunch site
 argument-hint: "[site name or domain]"
 when_to_use: Use when the owner asks how their AgentLaunch site did this week, for a weekly SEO or AI visibility summary, or what is waiting for their approval.
-allowed-tools:
-  - mcp__plugin_agentlaunch_agentlaunch__growth_list_sites
-  - mcp__plugin_agentlaunch_agentlaunch__growth_overview
-  - mcp__plugin_agentlaunch_agentlaunch__growth_ai_visibility
-  - mcp__plugin_agentlaunch_agentlaunch__growth_rank_history
-  - mcp__plugin_agentlaunch_agentlaunch__growth_articles
-  - mcp__plugin_agentlaunch_agentlaunch__growth_search_console
-  - mcp__plugin_agentlaunch_agentlaunch__growth_tasks
 ---
 
 # AgentLaunch weekly review

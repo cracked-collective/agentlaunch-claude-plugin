@@ -3,12 +3,6 @@ name: approve-ready
 description: Review AgentLaunch drafts waiting for approval and approve or reject them with your OK
 argument-hint: "[site name or domain]"
 disable-model-invocation: true
-allowed-tools:
-  - mcp__plugin_agentlaunch_agentlaunch__growth_list_sites
-  - mcp__plugin_agentlaunch_agentlaunch__growth_settings
-  - mcp__plugin_agentlaunch_agentlaunch__growth_articles
-  - mcp__plugin_agentlaunch_agentlaunch__growth_get_article
-  - mcp__plugin_agentlaunch_agentlaunch__growth_refresh_items
 ---
 
 # Approve ready articles

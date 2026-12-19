@@ -52,8 +52,8 @@ Then try: "List my AgentLaunch sites."
 Claude may also start `weekly-review` and `fix-wrong-facts` on its own when you ask a matching
 question. `approve-ready` only runs when you type it.
 
-The skills pre-approve the read-only tools they use. Write tools (approve, reject, edit, create)
-still ask for permission each time.
+Claude Code asks for your permission the first time each AgentLaunch tool runs. The write tools
+(approve, reject, edit, create) change your data, so read what they will do before allowing them.
 
 ## Tools
 

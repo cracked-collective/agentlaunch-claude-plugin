@@ -3,13 +3,6 @@ name: fix-wrong-facts
 description: Find what AI assistants get wrong about your product and plan the fixes
 argument-hint: "[site name or domain]"
 when_to_use: Use when the owner asks what ChatGPT, Claude, Gemini, Perplexity or Grok get wrong about their product, or how to correct AI answers.
-allowed-tools:
-  - mcp__plugin_agentlaunch_agentlaunch__growth_list_sites
-  - mcp__plugin_agentlaunch_agentlaunch__growth_ai_visibility
-  - mcp__plugin_agentlaunch_agentlaunch__growth_settings
-  - mcp__plugin_agentlaunch_agentlaunch__growth_citations
-  - mcp__plugin_agentlaunch_agentlaunch__growth_articles
-  - mcp__plugin_agentlaunch_agentlaunch__growth_get_article
 ---
 
 # Fix wrong facts in AI answers
