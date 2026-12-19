@@ -11,7 +11,7 @@
       "name": "agentlaunch",
       "source": "./",
       "description": "Get your software named in AI answers and ranked on Google. 33 AgentLaunch tools plus weekly-review, fix-wrong-facts and approve-ready skills.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "marketing",
       "tags": ["seo", "aeo", "ai-visibility", "marketing", "mcp"],
       "homepage": "https://www.agentlaun.ch/docs/mcp/",

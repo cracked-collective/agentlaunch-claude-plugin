@@ -1,7 +1,7 @@
 {
   "name": "agentlaunch",
   "displayName": "AgentLaunch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Get your software named in AI answers and ranked on Google. Connects Claude Code to AgentLaunch (33 tools) and adds skills for a weekly review, fixing wrong facts in AI answers and approving drafts.",
   "author": {
     "name": "AgentLaunch",
