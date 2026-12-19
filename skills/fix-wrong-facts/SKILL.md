@@ -10,11 +10,11 @@ when_to_use: Use when the owner asks what ChatGPT, Claude, Gemini, Perplexity or
 Find the facts AI assistants get wrong about the owner's product, show where each one comes from,
 and propose fixes. Nothing is changed without the owner's yes.
 
-Site asked for: $ARGUMENTS
+The site to use is the one the owner named when starting this skill, if any.
 
 ## Steps
 
-1. Call `growth_list_sites` and pick the site (match the name or domain above; if there are
+1. Call `growth_list_sites` and pick the site (match the site name or domain the owner gave; if there are
    several and none was given, ask which one and stop).
 2. Call `growth_ai_visibility` with `detail: "full"` and read the wrong-fact flags, the answers
    they came from, the engine and the question asked.

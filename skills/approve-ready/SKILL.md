@@ -10,11 +10,11 @@ disable-model-invocation: true
 Walk the owner through the drafts waiting for approval on one AgentLaunch site. Approving can
 publish to the live site, so every approval needs the owner's explicit yes.
 
-Site asked for: $ARGUMENTS
+The site to use is the one the owner named when starting this skill, if any.
 
 ## Steps
 
-1. Call `growth_list_sites` and pick the site (match the name or domain above; if there are
+1. Call `growth_list_sites` and pick the site (match the site name or domain the owner gave; if there are
    several and none was given, ask which one and stop).
 2. Call `growth_settings` to learn the approval mode and the publish target, so you can say what
    approving will do (publish straight away, open a pull request on GitHub, or wait for the owner

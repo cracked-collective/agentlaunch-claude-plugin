@@ -10,11 +10,11 @@ when_to_use: Use when the owner asks how their AgentLaunch site did this week, f
 Give the owner a short weekly review of one AgentLaunch site. Only read data in this command. Do
 not approve, reject, publish or change anything.
 
-Site asked for: $ARGUMENTS
+The site to use is the one the owner named when starting this skill, if any.
 
 ## Steps
 
-1. Call `growth_list_sites`. If a site name or domain was given above, pick the site that matches
+1. Call `growth_list_sites`. If the owner named a site or domain, pick the site that matches
    it. If none was given and there is one site, use it. If there are several, list them and ask
    which one, then stop.
 2. Call these for the site (they are independent, so call them together):
