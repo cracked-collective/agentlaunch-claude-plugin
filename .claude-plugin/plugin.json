@@ -22,7 +22,6 @@
     "content-marketing",
     "mcp"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.agentlaun.ch/docs/mcp-tools/",
   "supportUrl": "mailto:support@agentlaun.ch",
   "privacyPolicyUrl": "https://www.agentlaun.ch/privacy/",
